@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://t-rk-e-codnames.onrender.com/sitemap.xml
