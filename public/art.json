@@ -1,0 +1,9 @@
+[
+{"id":"liberty","team":"red","name":"Halka Yol Gösteren Özgürlük","artist":"Eugène Delacroix","year":"1830","file":"Eugène Delacroix - Le 28 Juillet. La Liberté guidant le peuple.jpg"},
+{"id":"napoleon","team":"red","name":"Napolyon Alpleri Geçerken","artist":"Jacques-Louis David","year":"1801","file":"David - Napoleon crossing the Alps - Malmaison1.jpg"},
+{"id":"starry","team":"blue","name":"Yıldızlı Gece","artist":"Vincent van Gogh","year":"1889","file":"Van Gogh - Starry Night - Google Art Project.jpg"},
+{"id":"wanderer","team":"blue","name":"Sis Denizinin Üzerindeki Gezgin","artist":"Caspar David Friedrich","year":"1818","file":"Caspar David Friedrich - Wanderer above the Sea of Fog.jpeg"},
+{"id":"milkmaid","team":"neutral","name":"Sütçü Kadın","artist":"Johannes Vermeer","year":"1658–1660","file":"Johannes Vermeer - Het melkmeisje - Google Art Project.jpg"},
+{"id":"mona","team":"neutral","name":"Mona Lisa","artist":"Leonardo da Vinci","year":"1503–1519","file":"Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg"},
+{"id":"isle","team":"black","name":"Ölüler Adası","artist":"Arnold Böcklin","year":"1883","file":"Arnold Böcklin - Die Toteninsel III (Alte Nationalgalerie, Berlin).jpg"}
+]
