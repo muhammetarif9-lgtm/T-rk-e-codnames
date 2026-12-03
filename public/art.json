@@ -10,7 +10,8 @@
     "styleEn": "Romanticism",
     "descriptionTr": "1830 devriminin barikatlarında özgürlük kişileştirilir.",
     "descriptionEn": "Liberty is personified on the barricades of the 1830 revolution.",
-    "nameEn": "Liberty Leading the People"
+    "nameEn": "Liberty Leading the People",
+    "collection": "art"
   },
   {
     "id": "napoleon",
@@ -23,7 +24,8 @@
     "styleEn": "Neoclassicism",
     "descriptionTr": "Şahlanan at liderin gücünü idealize eder.",
     "descriptionEn": "The rearing horse idealizes the leader’s power.",
-    "nameEn": "Napoleon Crossing the Alps"
+    "nameEn": "Napoleon Crossing the Alps",
+    "collection": "art"
   },
   {
     "id": "starry",
@@ -36,7 +38,8 @@
     "styleEn": "Post-Impressionism",
     "descriptionTr": "Hareketli gökyüzü doğanın duygusal yorumunu sunar.",
     "descriptionEn": "The swirling sky offers an emotional interpretation of nature.",
-    "nameEn": "The Starry Night"
+    "nameEn": "The Starry Night",
+    "collection": "art"
   },
   {
     "id": "wanderer",
@@ -49,7 +52,8 @@
     "styleEn": "Romanticism",
     "descriptionTr": "Sisli manzara insanın doğa karşısındaki küçüklüğünü düşündürür.",
     "descriptionEn": "The misty landscape evokes human smallness before nature.",
-    "nameEn": "Wanderer above the Sea of Fog"
+    "nameEn": "Wanderer above the Sea of Fog",
+    "collection": "art"
   },
   {
     "id": "milkmaid",
@@ -62,7 +66,8 @@
     "styleEn": "Baroque",
     "descriptionTr": "Gündelik emek sessiz ışıkla yüceltilir.",
     "descriptionEn": "Everyday labor is elevated through quiet light.",
-    "nameEn": "The Milkmaid"
+    "nameEn": "The Milkmaid",
+    "collection": "art"
   },
   {
     "id": "mona",
@@ -75,7 +80,8 @@
     "styleEn": "High Renaissance",
     "descriptionTr": "Gizemli ifade ve yumuşak gölgeler portreye derinlik verir.",
     "descriptionEn": "An enigmatic expression and soft shadows deepen the portrait.",
-    "nameEn": "Mona Lisa"
+    "nameEn": "Mona Lisa",
+    "collection": "art"
   },
   {
     "id": "isle",
@@ -88,7 +94,8 @@
     "styleEn": "Symbolism",
     "descriptionTr": "Servili ada ölüm ve bilinmeyene yolculuğu çağrıştırır.",
     "descriptionEn": "The cypress island evokes death and a journey into the unknown.",
-    "nameEn": "Isle of the Dead"
+    "nameEn": "Isle of the Dead",
+    "collection": "art"
   },
   {
     "id": "classic-1",
@@ -101,7 +108,8 @@
     "styleEn": "Baroque",
     "file": "Calling-of-st-matthew.jpg",
     "descriptionTr": "Işık, sıradan bir vergi tahsildarının ilahi çağrıyla dönüşümünü görünür kılar.",
-    "descriptionEn": "Light reveals the transformation of an ordinary tax collector through a divine calling."
+    "descriptionEn": "Light reveals the transformation of an ordinary tax collector through a divine calling.",
+    "collection": "art"
   },
   {
     "id": "classic-2",
@@ -114,7 +122,8 @@
     "styleEn": "Baroque",
     "file": "Caravaggio - Supper at Emmaus - National Gallery.jpg",
     "descriptionTr": "Öğrenciler dirilen İsa'yı sofrada tanır; jestler şaşkınlığı büyütür.",
-    "descriptionEn": "The disciples recognize the risen Christ at supper; gestures amplify their astonishment."
+    "descriptionEn": "The disciples recognize the risen Christ at supper; gestures amplify their astonishment.",
+    "collection": "art"
   },
   {
     "id": "classic-3",
@@ -127,7 +136,8 @@
     "styleEn": "Baroque",
     "file": "Judith Beheading Holofernes - Caravaggio.jpg",
     "descriptionTr": "Judith'in eylemi, cesaret ile şiddetin ahlaki gerilimini karşı karşıya getirir.",
-    "descriptionEn": "Judith's act confronts courage with the moral tension of violence."
+    "descriptionEn": "Judith's act confronts courage with the moral tension of violence.",
+    "collection": "art"
   },
   {
     "id": "classic-4",
@@ -140,7 +150,8 @@
     "styleEn": "Baroque",
     "file": "Caravaggio - The Incredulity of Saint Thomas.jpg",
     "descriptionTr": "Tomas'ın yaraya dokunması, inanç ile fiziksel kanıt arasındaki ilişkiyi sorgular.",
-    "descriptionEn": "Thomas touching the wound explores the relationship between faith and physical evidence."
+    "descriptionEn": "Thomas touching the wound explores the relationship between faith and physical evidence.",
+    "collection": "art"
   },
   {
     "id": "classic-5",
@@ -153,7 +164,8 @@
     "styleEn": "Baroque",
     "file": "Narcissus-Caravaggio (1594-96) edited.jpg",
     "descriptionTr": "Kendi yansımasına kapılan genç, kendine duyulan tutkunun yalnızlığını simgeler.",
-    "descriptionEn": "A youth captivated by his reflection embodies the isolation of self-obsession."
+    "descriptionEn": "A youth captivated by his reflection embodies the isolation of self-obsession.",
+    "collection": "art"
   },
   {
     "id": "classic-6",
@@ -166,7 +178,8 @@
     "styleEn": "Baroque",
     "file": "Medusa by Caravaggio.jpg",
     "descriptionTr": "Kalkan üzerindeki dehşetli yüz, mitolojik korkuyu izleyiciye yöneltir.",
-    "descriptionEn": "The terrified face on a shield directs mythological horror toward the viewer."
+    "descriptionEn": "The terrified face on a shield directs mythological horror toward the viewer.",
+    "collection": "art"
   },
   {
     "id": "classic-7",
@@ -179,7 +192,8 @@
     "styleEn": "Baroque",
     "file": "The Taking of Christ-Caravaggio (c.1602).jpg",
     "descriptionTr": "Yahuda'nın öpücüğü ihanet anını karanlık ve sıkışık bir kompozisyonda gösterir.",
-    "descriptionEn": "Judas's kiss depicts betrayal in a dark, compressed composition."
+    "descriptionEn": "Judas's kiss depicts betrayal in a dark, compressed composition.",
+    "collection": "art"
   },
   {
     "id": "classic-8",
@@ -192,7 +206,8 @@
     "styleEn": "High Renaissance",
     "file": "Michelangelo - Creation of Adam (cropped).jpg",
     "descriptionTr": "Birbirine yaklaşan eller, yaşamın aktarılışını ve insanın ilahi olanla bağını anlatır.",
-    "descriptionEn": "Nearly touching hands convey the gift of life and humanity's bond with the divine."
+    "descriptionEn": "Nearly touching hands convey the gift of life and humanity's bond with the divine.",
+    "collection": "art"
   },
   {
     "id": "classic-9",
@@ -205,7 +220,8 @@
     "styleEn": "High Renaissance",
     "file": "Michelangelo, Last Judgment (cropped).jpg",
     "descriptionTr": "Diriliş ve yargı sahnesi insan kaderini devasa bir figür düzeniyle işler.",
-    "descriptionEn": "The resurrection and judgment explore human destiny through a monumental arrangement of figures."
+    "descriptionEn": "The resurrection and judgment explore human destiny through a monumental arrangement of figures.",
+    "collection": "art"
   },
   {
     "id": "classic-10",
@@ -218,7 +234,8 @@
     "styleEn": "High Renaissance",
     "file": "Michelangelo's David.jpg",
     "descriptionTr": "Golyat'la karşılaşmadan önceki gerilim, insan iradesi ve cesaretini öne çıkarır.",
-    "descriptionEn": "Tension before confronting Goliath emphasizes human resolve and courage."
+    "descriptionEn": "Tension before confronting Goliath emphasizes human resolve and courage.",
+    "collection": "art"
   },
   {
     "id": "classic-11",
@@ -231,7 +248,8 @@
     "styleEn": "High Renaissance",
     "file": "Michelangelo's Pieta 5450 cropncleaned edit.jpg",
     "descriptionTr": "Meryem'in ölü oğlunu taşıması, yas ve şefkati idealize edilmiş biçimlerle birleştirir.",
-    "descriptionEn": "Mary holding her dead son combines grief and compassion with idealized forms."
+    "descriptionEn": "Mary holding her dead son combines grief and compassion with idealized forms.",
+    "collection": "art"
   },
   {
     "id": "classic-12",
@@ -244,7 +262,8 @@
     "styleEn": "Early Renaissance",
     "file": "Donatello - David - Bargello.jpg",
     "descriptionTr": "Golyat'ın başı üzerinde duran genç, zekânın kaba kuvvete üstünlüğünü düşündürür.",
-    "descriptionEn": "The youth standing over Goliath's head suggests intelligence triumphing over brute strength."
+    "descriptionEn": "The youth standing over Goliath's head suggests intelligence triumphing over brute strength.",
+    "collection": "art"
   },
   {
     "id": "classic-13",
@@ -257,7 +276,8 @@
     "styleEn": "Early Renaissance",
     "file": "Gattamelata.jpg",
     "descriptionTr": "Atlı komutan heykeli, antik Roma geleneğini Rönesans'ın birey anlayışıyla birleştirir.",
-    "descriptionEn": "The equestrian commander combines ancient Roman tradition with Renaissance individualism."
+    "descriptionEn": "The equestrian commander combines ancient Roman tradition with Renaissance individualism.",
+    "collection": "art"
   },
   {
     "id": "classic-14",
@@ -270,7 +290,8 @@
     "styleEn": "High Renaissance",
     "file": "Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
     "descriptionTr": "İhanet duyurusu havarilerin farklı tepkileriyle dramatik bir anlatıya dönüşür.",
-    "descriptionEn": "The announcement of betrayal becomes a drama through the apostles' varied reactions."
+    "descriptionEn": "The announcement of betrayal becomes a drama through the apostles' varied reactions.",
+    "collection": "art"
   },
   {
     "id": "classic-15",
@@ -283,7 +304,8 @@
     "styleEn": "High Renaissance",
     "file": "Lady with an Ermine - Leonardo da Vinci (adjusted levels).jpg",
     "descriptionTr": "Dönen figür ve hayvan, portreye hareket ve saray kültürüne dair semboller katar.",
-    "descriptionEn": "The turning figure and animal bring movement and courtly symbolism to portraiture."
+    "descriptionEn": "The turning figure and animal bring movement and courtly symbolism to portraiture.",
+    "collection": "art"
   },
   {
     "id": "classic-16",
@@ -296,7 +318,8 @@
     "styleEn": "Early Renaissance",
     "file": "Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg",
     "descriptionTr": "Denizden doğan Venüs, klasik mitolojiyi ideal güzellik anlayışıyla birleştirir.",
-    "descriptionEn": "Venus rising from the sea unites classical mythology with ideal beauty."
+    "descriptionEn": "Venus rising from the sea unites classical mythology with ideal beauty.",
+    "collection": "art"
   },
   {
     "id": "classic-17",
@@ -309,7 +332,8 @@
     "styleEn": "Early Renaissance",
     "file": "Botticelli-primavera.jpg",
     "descriptionTr": "Mitolojik figürler bahar, aşk ve doğanın yenilenmesini çağrıştırır.",
-    "descriptionEn": "Mythological figures evoke spring, love and nature's renewal."
+    "descriptionEn": "Mythological figures evoke spring, love and nature's renewal.",
+    "collection": "art"
   },
   {
     "id": "classic-18",
@@ -322,7 +346,8 @@
     "styleEn": "High Renaissance",
     "file": "Raphael School of Athens.jpg",
     "descriptionTr": "Antik filozoflar bilgi, akıl ve farklı düşünce geleneklerini aynı mekânda buluşturur.",
-    "descriptionEn": "Ancient philosophers unite knowledge, reason and different intellectual traditions in one space."
+    "descriptionEn": "Ancient philosophers unite knowledge, reason and different intellectual traditions in one space.",
+    "collection": "art"
   },
   {
     "id": "classic-19",
@@ -335,7 +360,8 @@
     "styleEn": "High Renaissance",
     "file": "Raffael - Sixtinische Madonna - Google Art Project.jpg",
     "descriptionTr": "Meryem ve çocuk figürü, dünyevi izleyici ile kutsal alan arasında bağ kurar.",
-    "descriptionEn": "Mary and child connect the earthly viewer with the sacred realm."
+    "descriptionEn": "Mary and child connect the earthly viewer with the sacred realm.",
+    "collection": "art"
   },
   {
     "id": "classic-20",
@@ -348,7 +374,8 @@
     "styleEn": "Baroque",
     "file": "The Night Watch - HD.jpg",
     "descriptionTr": "Milis grubunun hareketli düzeni, geleneksel toplu portreyi dramatik bir sahneye dönüştürür.",
-    "descriptionEn": "The militia's dynamic arrangement transforms a group portrait into a dramatic scene."
+    "descriptionEn": "The militia's dynamic arrangement transforms a group portrait into a dramatic scene.",
+    "collection": "art"
   },
   {
     "id": "classic-21",
@@ -361,7 +388,8 @@
     "styleEn": "Baroque",
     "file": "Rembrandt Harmensz. van Rijn - The Return of the Prodigal Son.jpg",
     "descriptionTr": "Babanın oğlunu kucaklaması bağışlama, pişmanlık ve merhameti işler.",
-    "descriptionEn": "The father's embrace explores forgiveness, repentance and mercy."
+    "descriptionEn": "The father's embrace explores forgiveness, repentance and mercy.",
+    "collection": "art"
   },
   {
     "id": "classic-22",
@@ -374,7 +402,8 @@
     "styleEn": "Baroque",
     "file": "1665 Girl with a Pearl Earring.jpg",
     "descriptionTr": "Dönük bakış ve ışıldayan küpe, kimliği belirsiz figüre yakınlık ve gizem katar.",
-    "descriptionEn": "The turned gaze and luminous earring give the unidentified figure intimacy and mystery."
+    "descriptionEn": "The turned gaze and luminous earring give the unidentified figure intimacy and mystery.",
+    "collection": "art"
   },
   {
     "id": "classic-23",
@@ -387,7 +416,8 @@
     "styleEn": "Baroque",
     "file": "Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg",
     "descriptionTr": "Ayna, ressam ve izleyici arasındaki ilişki temsilin sınırlarını sorgular.",
-    "descriptionEn": "The mirror, painter and viewer question the boundaries of representation."
+    "descriptionEn": "The mirror, painter and viewer question the boundaries of representation.",
+    "collection": "art"
   },
   {
     "id": "classic-24",
@@ -400,7 +430,8 @@
     "styleEn": "Romanticism",
     "file": "El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg",
     "descriptionTr": "İnfaz sahnesi savaşın kahramanlık değil insan acısı ürettiğini vurgular.",
-    "descriptionEn": "The execution emphasizes human suffering rather than the heroism of war."
+    "descriptionEn": "The execution emphasizes human suffering rather than the heroism of war.",
+    "collection": "art"
   },
   {
     "id": "classic-25",
@@ -413,7 +444,8 @@
     "styleEn": "Romanticism",
     "file": "Francisco de Goya, Saturno devorando a su hijo (1819-1823).jpg",
     "descriptionTr": "Mitolojik baba figürü iktidar korkusunu ve yıkıcı şiddeti çağrıştırır.",
-    "descriptionEn": "The mythological father evokes fear of losing power and destructive violence."
+    "descriptionEn": "The mythological father evokes fear of losing power and destructive violence.",
+    "collection": "art"
   },
   {
     "id": "classic-26",
@@ -426,7 +458,8 @@
     "styleEn": "Northern Renaissance",
     "file": "El jardín de las Delicias, de El Bosco.jpg",
     "descriptionTr": "Üç kanatlı eser haz, günah ve sonuçları üzerine fantastik bir dünya kurar.",
-    "descriptionEn": "The triptych creates a fantastic world of pleasure, sin and consequences."
+    "descriptionEn": "The triptych creates a fantastic world of pleasure, sin and consequences.",
+    "collection": "art"
   },
   {
     "id": "classic-27",
@@ -439,7 +472,8 @@
     "styleEn": "Northern Renaissance",
     "file": "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project.jpg",
     "descriptionTr": "Dev yapı insanın sınırsız hırsını ve ortak dilin kırılganlığını düşündürür.",
-    "descriptionEn": "The immense structure evokes limitless human ambition and the fragility of shared language."
+    "descriptionEn": "The immense structure evokes limitless human ambition and the fragility of shared language.",
+    "collection": "art"
   },
   {
     "id": "classic-28",
@@ -452,7 +486,8 @@
     "styleEn": "Baroque",
     "file": "Peter Paul Rubens - The Elevation of the Cross.jpg",
     "descriptionTr": "Çapraz kompozisyon ve kaslı figürler fiziksel çabayı ve dinsel dramı yoğunlaştırır.",
-    "descriptionEn": "Diagonal composition and muscular figures intensify physical effort and religious drama."
+    "descriptionEn": "Diagonal composition and muscular figures intensify physical effort and religious drama.",
+    "collection": "art"
   },
   {
     "id": "classic-29",
@@ -465,7 +500,8 @@
     "styleEn": "Baroque",
     "file": "Apollo and Daphne (Bernini).jpg",
     "descriptionTr": "Daphne'nin ağaca dönüşümü mermerde hareket ve dönüşümün sınırlarını zorlar.",
-    "descriptionEn": "Daphne's transformation into a tree pushes the limits of movement and metamorphosis in marble."
+    "descriptionEn": "Daphne's transformation into a tree pushes the limits of movement and metamorphosis in marble.",
+    "collection": "art"
   },
   {
     "id": "classic-30",
@@ -478,7 +514,8 @@
     "styleEn": "Baroque",
     "file": "Ecstasy of Saint Teresa September 2015-2a.jpg",
     "descriptionTr": "Heykel, ışık ve mimari mistik deneyimi teatral bir bütün olarak sunar.",
-    "descriptionEn": "Sculpture, light and architecture present mystical experience as a theatrical whole."
+    "descriptionEn": "Sculpture, light and architecture present mystical experience as a theatrical whole.",
+    "collection": "art"
   },
   {
     "id": "classic-31",
@@ -491,7 +528,8 @@
     "styleEn": "Neoclassicism",
     "file": "David - The Death of Socrates.jpg",
     "descriptionTr": "Sokrates ölüm karşısında düşüncelerine bağlı kalarak ahlaki kararlılığı temsil eder.",
-    "descriptionEn": "Socrates remains faithful to his beliefs in the face of death, embodying moral resolve."
+    "descriptionEn": "Socrates remains faithful to his beliefs in the face of death, embodying moral resolve.",
+    "collection": "art"
   },
   {
     "id": "classic-32",
@@ -504,6 +542,581 @@
     "styleEn": "Romanticism",
     "file": "JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg",
     "descriptionTr": "Gemi kazasından sağ kalanların umudu ve çaresizliği toplumsal bir felaketi görünür kılar.",
-    "descriptionEn": "Survivors' hope and despair make a social catastrophe visible."
+    "descriptionEn": "Survivors' hope and despair make a social catastrophe visible.",
+    "collection": "art"
+  },
+  {
+    "id": "classic-33",
+    "team": "red",
+    "collection": "art",
+    "name": "Fırtına",
+    "nameEn": "The Tempest",
+    "artist": "Giorgione",
+    "year": "yaklaşık 1508",
+    "style": "Rönesans",
+    "styleEn": "Renaissance",
+    "file": "Giorgione - The Tempest - Google Art Project.jpg",
+    "descriptionTr": "Fırtınalı manzara ve gizemli figürler doğa ile insan arasındaki gerilimi düşündürür.",
+    "descriptionEn": "A stormy landscape and mysterious figures evoke the tension between humanity and nature."
+  },
+  {
+    "id": "myth-0-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Prometheus",
+    "nameEn": "Prometheus",
+    "file": "Piero di Cosimo - The Myth of Prometheus - WGA17652.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "İnsanlara ateşi armağan eden Titan, Zeus tarafından cezalandırılır.",
+    "descriptionEn": "The Titan gives fire to humanity and is punished by Zeus."
+  },
+  {
+    "id": "myth-1-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Medusa",
+    "nameEn": "Medusa",
+    "file": "Medusa (1903) - Wilhelm Kotarbiński.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Bakışı insanları taşa çeviren Gorgon, Perseus tarafından yenilir.",
+    "descriptionEn": "The Gorgon whose gaze turns people to stone is defeated by Perseus."
+  },
+  {
+    "id": "myth-2-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "İkarus",
+    "nameEn": "Icarus",
+    "file": "Landscape with the Fall of Icarus.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Balmumu kanatları güneşe yaklaşınca erir.",
+    "descriptionEn": "His wax wings melt when he flies too close to the sun."
+  },
+  {
+    "id": "myth-3-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Sisifos",
+    "nameEn": "Sisyphus",
+    "file": "Sisyphus by von Stuck.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Sonsuza dek bir kayayı tepeye çıkarmaya mahkûmdur.",
+    "descriptionEn": "He is condemned to roll a boulder uphill forever."
+  },
+  {
+    "id": "myth-4-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Athena",
+    "nameEn": "Athena",
+    "file": "Pallas Athena - Franz von Stuck (1898).jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Bilgelik ve stratejik savaş tanrıçasıdır.",
+    "descriptionEn": "She is the goddess of wisdom and strategic warfare."
+  },
+  {
+    "id": "myth-5-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Hermes",
+    "nameEn": "Hermes",
+    "file": "Hermes Ingenui Pio-Clementino Inv544.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Tanrıların habercisi ve yolcuların koruyucusudur.",
+    "descriptionEn": "The messenger of the gods protects travelers."
+  },
+  {
+    "id": "myth-6-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Hades",
+    "nameEn": "Hades",
+    "file": "Pluto and Proserpina Bernini.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Yeraltı dünyasının hükümdarıdır.",
+    "descriptionEn": "He rules the underworld."
+  },
+  {
+    "id": "myth-7-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Orpheus",
+    "nameEn": "Orpheus",
+    "file": "Gustave Moreau - Orpheus - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Müziğiyle yeraltına iner, ancak Eurydike'yi geri getiremez.",
+    "descriptionEn": "His music takes him to the underworld, but he fails to bring Eurydice back."
+  },
+  {
+    "id": "myth-8-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Artemis",
+    "nameEn": "Artemis",
+    "file": "Diana of Versailles.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Av ve vahşi doğanın tanrıçasıdır.",
+    "descriptionEn": "She is the goddess of hunting and wilderness."
+  },
+  {
+    "id": "myth-9-red",
+    "collection": "myth",
+    "team": "red",
+    "name": "Atlas",
+    "nameEn": "Atlas",
+    "file": "Singer Sargent, John - Atlas and the Hesperides (1925).jpg",
+    "artist": "",
+    "year": "",
+    "style": "Mitoloji",
+    "styleEn": "Mythology",
+    "descriptionTr": "Göğü omuzlarında taşımakla cezalandırılır.",
+    "descriptionEn": "He is punished by having to bear the heavens."
+  },
+  {
+    "id": "fate-0-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Bilge",
+    "nameEn": "Sage",
+    "file": "RWS Tarot 09 Hermit.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "İç sesini dinlemek için yalnızlığa çekilmeyi simgeler.",
+    "descriptionEn": "Represents withdrawing to hear one's inner voice."
+  },
+  {
+    "id": "fate-1-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Deli",
+    "nameEn": "Fool",
+    "file": "RWS Tarot 00 Fool.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Bilinmeyene adım atmanın cesareti ve riskidir.",
+    "descriptionEn": "The courage and risk of stepping into the unknown."
+  },
+  {
+    "id": "fate-2-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "İmparator",
+    "nameEn": "Emperor",
+    "file": "RWS Tarot 04 Emperor.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Düzen, otorite ve sorumluluğu simgeler.",
+    "descriptionEn": "Represents order, authority and responsibility."
+  },
+  {
+    "id": "fate-3-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Gezgin",
+    "nameEn": "Traveler",
+    "file": "RWS Tarot 07 Chariot.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Yönünü seçme ve iradeyle ilerleme arketipidir.",
+    "descriptionEn": "The archetype of choosing a direction and moving with resolve."
+  },
+  {
+    "id": "fate-4-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Yargıç",
+    "nameEn": "Justice",
+    "file": "RWS Tarot 11 Justice.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Kararların sonuçlarıyla yüzleşmeyi anlatır.",
+    "descriptionEn": "Represents facing the consequences of decisions."
+  },
+  {
+    "id": "fate-5-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Âşık",
+    "nameEn": "Lovers",
+    "file": "RWS Tarot 06 Lovers.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Bağ kurma ve değerler arasında seçim yapmayı simgeler.",
+    "descriptionEn": "Represents connection and choosing between values."
+  },
+  {
+    "id": "fate-6-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Kâhin",
+    "nameEn": "Oracle",
+    "file": "RWS Tarot 02 High Priestess.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Sezgi ve henüz açığa çıkmamış bilgiyi simgeler.",
+    "descriptionEn": "Represents intuition and hidden knowledge."
+  },
+  {
+    "id": "fate-7-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Cellat",
+    "nameEn": "Death",
+    "file": "RWS Tarot 13 Death.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Bir dönemin kapanması ve dönüşümün başlangıcıdır.",
+    "descriptionEn": "The end of one chapter and beginning of transformation."
+  },
+  {
+    "id": "fate-8-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Yıldız",
+    "nameEn": "Star",
+    "file": "RWS Tarot 17 Star.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Zorluklardan sonra yeniden umut bulmayı anlatır.",
+    "descriptionEn": "Represents renewed hope after hardship."
+  },
+  {
+    "id": "fate-9-red",
+    "collection": "fate",
+    "team": "red",
+    "name": "Ay",
+    "nameEn": "Moon",
+    "file": "RWS Tarot 18 Moon.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kader",
+    "styleEn": "Fate",
+    "descriptionTr": "Belirsizlik ve yanılsamalarla yüzleşmeyi simgeler.",
+    "descriptionEn": "Represents facing uncertainty and illusion."
+  },
+  {
+    "id": "treasure-0-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Gemi",
+    "nameEn": "Ship",
+    "file": "Ivan Aivazovsky - The Ninth Wave - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Kayıp yolculukların ve denizin gücünün simgesi.",
+    "descriptionEn": "A symbol of lost voyages and the power of the sea."
+  },
+  {
+    "id": "treasure-1-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Usturlap",
+    "nameEn": "Astrolabe",
+    "file": "Astrolabe-Persian-18C.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Gökyüzünü ölçmek ve yön bulmak için kullanılan tarihi araç.",
+    "descriptionEn": "A historical instrument for measuring the sky and navigation."
+  },
+  {
+    "id": "treasure-2-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Maske",
+    "nameEn": "Mask",
+    "file": "Mask of Agamemnon.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Miken mezarlarından çıkan altın ölüm maskesi.",
+    "descriptionEn": "A gold funerary mask from Mycenaean graves."
+  },
+  {
+    "id": "treasure-3-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "El yazması",
+    "nameEn": "Manuscript",
+    "file": "Voynich Manuscript (1).jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Yazısı hâlâ kesin biçimde çözülememiş gizemli kitap.",
+    "descriptionEn": "A mysterious book whose writing remains undeciphered."
+  },
+  {
+    "id": "treasure-4-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Taç",
+    "nameEn": "Crown",
+    "file": "Imperial Crown of the Holy Roman Empire.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Hükümdarlık ve meşruiyetin simgesi.",
+    "descriptionEn": "A symbol of sovereignty and legitimacy."
+  },
+  {
+    "id": "treasure-5-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Kadeh",
+    "nameEn": "Chalice",
+    "file": "Holy Chalice of Valencia.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Kutsal kadeh gelenekleriyle ilişkilendirilen tarihi nesne.",
+    "descriptionEn": "A historical object associated with Holy Grail traditions."
+  },
+  {
+    "id": "treasure-6-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Taht",
+    "nameEn": "Throne",
+    "file": "Throne of Charlemagne.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Siyasi otorite ve törensel gücü temsil eder.",
+    "descriptionEn": "Represents political authority and ceremonial power."
+  },
+  {
+    "id": "treasure-7-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Pusula",
+    "nameEn": "Compass",
+    "file": "Compass rose pale.svg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Denizcilerin yön bulma geleneğini temsil eder.",
+    "descriptionEn": "Represents the navigational tradition of sailors."
+  },
+  {
+    "id": "treasure-8-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Sikke",
+    "nameEn": "Coin",
+    "file": "Athenian tetradrachm.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Antik ticaret ve şehir kimliğinin izlerini taşır.",
+    "descriptionEn": "Bears traces of ancient trade and civic identity."
+  },
+  {
+    "id": "treasure-9-red",
+    "collection": "treasure",
+    "team": "red",
+    "name": "Yüzük",
+    "nameEn": "Ring",
+    "file": "Ring of Silvianus.jpg",
+    "artist": "",
+    "year": "",
+    "style": "Kayıp Hazineler",
+    "styleEn": "Lost Treasures",
+    "descriptionTr": "Roma döneminden kalan, bir lanet yazıtıyla ilişkilendirilen yüzük.",
+    "descriptionEn": "A Roman ring associated with a curse inscription."
+  },
+  {
+    "id": "mind-0-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Vicdan",
+    "nameEn": "Conscience",
+    "file": "William Holman Hunt - The Awakening Conscience - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Kendi davranışlarımızı ahlaki açıdan değerlendirme yetimizdir.",
+    "descriptionEn": "Our capacity to judge our own actions morally."
+  },
+  {
+    "id": "mind-1-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Kibir",
+    "nameEn": "Pride",
+    "file": "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Kendi önemini abartmak, sınırlarını görmeyi zorlaştırır.",
+    "descriptionEn": "Inflated self-importance makes limits harder to recognize."
+  },
+  {
+    "id": "mind-2-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Korku",
+    "nameEn": "Fear",
+    "file": "Edvard Munch - The Scream - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Tehdit algısının bedende ve zihinde yarattığı tepkidir.",
+    "descriptionEn": "The response of mind and body to perceived threat."
+  },
+  {
+    "id": "mind-3-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Umut",
+    "nameEn": "Hope",
+    "file": "George Frederic Watts - Hope - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Belirsizliğe rağmen iyi bir geleceğin mümkün olduğuna inanmak.",
+    "descriptionEn": "Believing a better future is possible despite uncertainty."
+  },
+  {
+    "id": "mind-4-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Yalnızlık",
+    "nameEn": "Loneliness",
+    "file": "Caspar David Friedrich - Monk by the Sea - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Arzulanan bağ ile yaşanan bağ arasındaki mesafe.",
+    "descriptionEn": "The gap between desired and experienced connection."
+  },
+  {
+    "id": "mind-5-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Arzu",
+    "nameEn": "Desire",
+    "file": "John William Waterhouse - Hylas and the Nymphs (1896).jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Bir nesneye, kişiye veya deneyime yönelten istek.",
+    "descriptionEn": "A longing that draws us toward an object, person or experience."
+  },
+  {
+    "id": "mind-6-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Özgürlük",
+    "nameEn": "Freedom",
+    "file": "Eugène Delacroix - Le 28 Juillet. La Liberté guidant le peuple.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Kendi seçimlerini yapabilme ve sonuçlarını üstlenebilme.",
+    "descriptionEn": "The ability to make choices and accept their consequences."
+  },
+  {
+    "id": "mind-7-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Merak",
+    "nameEn": "Curiosity",
+    "file": "Joseph Wright of Derby - A Philosopher Lecturing on the Orrery - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Bilinmeyeni keşfetmeye yönelten zihinsel dürtü.",
+    "descriptionEn": "The mental drive to explore the unknown."
+  },
+  {
+    "id": "mind-8-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "İhanet",
+    "nameEn": "Betrayal",
+    "file": "The Taking of Christ-Caravaggio (c.1602).jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Güven ilişkisinin ihlal edilmesidir.",
+    "descriptionEn": "The violation of a relationship of trust."
+  },
+  {
+    "id": "mind-9-red",
+    "collection": "mind",
+    "team": "red",
+    "name": "Sabır",
+    "nameEn": "Patience",
+    "file": "Jean-François Millet - The Angelus - Google Art Project.jpg",
+    "artist": "",
+    "year": "",
+    "style": "İnsan Zihni",
+    "styleEn": "Human Mind",
+    "descriptionTr": "Beklerken amacını ve özdenetimini koruyabilmek.",
+    "descriptionEn": "Maintaining purpose and self-control while waiting."
   }
 ]
