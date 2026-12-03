@@ -1,1 +1,42 @@
 .waiting{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px}.waiting span,.player-chip{display:inline-block;background:#ffffff18;border-radius:5px;padding:4px;margin:2px}.lobby-settings{background:#242830df;border:1px solid #9e8556;border-radius:10px;padding:12px;display:grid;gap:8px}.lobby-settings label{display:flex;justify-content:space-between;align-items:center;gap:8px}.in-lobby .play-board,.in-lobby #timer,.in-lobby #status,.in-lobby #reaction{display:none!important}.in-lobby .play-board:has(#controls button){display:block!important}.in-lobby #board{display:none}.voter-list{position:absolute;top:2px;left:2px;display:flex;gap:2px;max-width:60%;overflow:hidden}.voter-list span{background:#45688a;color:white;border-radius:50%;font-size:8px;padding:3px}.active-team{box-shadow:0 0 15px #d8c28b88}.last-card h2{color:#ffe0a0}.rotate-note{display:none}#reaction{min-height:24px;text-align:center;color:#e3c78d} @media (orientation:landscape),(min-width:1000px){main{max-width:1500px}.layout{grid-template-columns:minmax(100px,17%) minmax(0,1fr) minmax(100px,17%)!important;align-items:start}.layout .center{grid-column:2;grid-row:1}.layout #blue{grid-column:1;grid-row:1}.layout #red{grid-column:3;grid-row:1}.team .roleline{display:block}.play-area{display:block!important}.match-chat{margin-top:8px;max-height:160px;overflow:auto}.tile{min-height:clamp(38px,10vh,90px)!important;font-size:clamp(9px,1.5vw,17px)!important}.tile.open img{height:clamp(24px,7vh,70px)}#timer{font-size:16px;padding:3px}#timer svg{max-height:32px}.status{padding:4px}.board{gap:4px}}@media (orientation:portrait) and (max-width:760px){.rotate-note{display:block;text-align:center;font-size:11px;color:#d4b77c;padding:4px}}
+
+/* Compact landscape: fit the whole board into the actual viewport. */
+@media (orientation:landscape) {
+ body:has(#game.in-match:not([hidden])) {overflow:hidden;}
+ main:has(#game.in-match:not([hidden])) {height:100vh;height:100dvh;max-width:none;padding:4px 8px;display:flex;flex-direction:column;gap:3px;overflow:hidden;}
+ main:has(#game.in-match:not([hidden])) > header {flex:none;flex-wrap:nowrap;gap:5px;min-height:24px;}
+ main:has(#game.in-match:not([hidden])) > header h1 {font-size:clamp(12px,3.8vh,21px);margin:0;letter-spacing:2px;white-space:nowrap;}
+ main:has(#game.in-match:not([hidden])) > header .muted {display:none;}
+ main:has(#game.in-match:not([hidden])) > header button,#game.in-match > .bar button {font-size:clamp(9px,2.7vh,13px);padding:3px 6px;white-space:nowrap;}
+ #game.in-match {flex:1;min-height:0;display:flex;flex-direction:column;gap:3px;}
+ #game.in-match > .bar {flex:none;gap:4px;margin:0!important;font-size:clamp(9px,2.7vh,13px);flex-wrap:nowrap;}
+ #game.in-match > .bar:last-of-type {display:none;}
+ #game.in-match > details {display:none;}
+ #game.in-match .layout {flex:1;min-height:0;margin:0;gap:5px;grid-template-columns:minmax(72px,16%) minmax(0,1fr) minmax(88px,19%)!important;grid-template-rows:minmax(0,1fr);align-items:stretch;}
+ #game.in-match .center {display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto minmax(0,1fr);gap:3px;min-height:0;min-width:0;}
+ #game.in-match #status {grid-column:1;grid-row:1;margin:0;padding:3px;font-size:clamp(10px,3vh,15px);line-height:1.15;}
+ #game.in-match #timer,#game.in-match #timer.historical {grid-column:2;grid-row:1;width:auto;height:auto;min-width:0;margin:0;padding:2px 5px;border:0;border-radius:5px;display:flex;align-items:center;gap:4px;font-size:clamp(11px,3vh,16px);white-space:nowrap;}
+ #game.in-match #timer svg {width:18px;height:20px;max-height:20px;}
+ #game.in-match #timer small {font-size:8px;}
+ #game.in-match #reaction {grid-column:1/-1;grid-row:2;min-height:0;font-size:clamp(9px,2.7vh,13px);line-height:1.15;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+ #game.in-match .play-area {grid-column:1/-1;grid-row:3;display:flex!important;min-height:0;gap:4px;}
+ #game.in-match .play-board {display:flex;flex-direction:column;flex:1;min-height:0;min-width:0;gap:3px;}
+ #game.in-match #board {flex:1;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));gap:3px;}
+ #game.in-match .tile,#game.in-match .tile.open {min-height:0!important;height:100%;padding:1px;line-height:1.05;font-size:clamp(8px,2.8vh,14px)!important;justify-content:center;}
+ #game.in-match .tile .word {padding:2px 0;overflow-wrap:anywhere;}
+ #game.in-match .tile small {font-size:clamp(5px,1.7vh,8px);padding:1px;}
+ #game.in-match .tile.open img {height:100%;}
+ #game.in-match .controls {flex:none;margin:0;gap:3px;flex-wrap:nowrap;align-items:center;font-size:clamp(9px,2.7vh,13px);}
+ #game.in-match .controls button,#game.in-match .controls input,#game.in-match .controls select {padding:4px;min-width:0;}
+ #game.in-match .team {padding:5px;min-height:0;overflow:auto;align-self:start;}
+ #game.in-match .team h2 {font-size:clamp(12px,3.5vh,18px);}
+ #game.in-match .team small,#game.in-match .names {font-size:clamp(8px,2.5vh,12px);margin:2px 0;}
+ #game.in-match .team button,#game.in-match .player-chip {font-size:clamp(8px,2.5vh,12px);padding:2px;margin:1px;}
+ #game.in-match .team button:disabled {display:none;}
+ #game.in-match .match-chat {width:clamp(88px,17vw,190px);flex:none;display:flex;flex-direction:column;min-height:0;max-height:none;margin:0;padding:4px;overflow:hidden;}
+ #game.in-match .match-chat h3 {font-size:10px;margin:0 0 3px;}
+ #game.in-match .chat-tabs button,#game.in-match .chat-compose button,#game.in-match .chat-compose input {font-size:9px;padding:3px;}
+ #game.in-match #generalPane,#game.in-match #teamPane {flex:1;min-height:0;display:flex;flex-direction:column;}
+ #game.in-match .match-chat #logs,#game.in-match .match-chat #teamLogs {flex:1;height:0;min-height:0;margin:3px 0;padding:3px;font-size:10px;overflow:auto;}
+ #game.in-match .chat-compose {flex:none;gap:2px;}
+}
